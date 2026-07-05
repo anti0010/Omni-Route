@@ -1,0 +1,21 @@
+kind = "web"
+previewPath = "/"
+title = "OmniRoute"
+version = "1.0.0"
+id = "artifacts/omniroute"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 3000
+
+[services.development]
+run = "cd /home/runner/workspace/omniroute-app && NEXT_TELEMETRY_DISABLED=1 PORT=3000 node --max-old-space-size=4096 scripts/dev/run-next.mjs dev"
+
+[services.env]
+PORT = "3000"

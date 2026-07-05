@@ -1,0 +1,1 @@
+- [OmniRoute Setup](omniroute-setup.md) — OmniRoute Next.js AI gateway install, port/memory/env/artifact wiring, and login defaults
